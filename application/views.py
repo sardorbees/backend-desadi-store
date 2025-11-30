@@ -10,8 +10,8 @@ from .models import Application
 from .serializers import ApplicationSerializer
 
 # 🔹 Токен и чат ID Telegram
-TELEGRAM_TOKEN = '8455589037:AAEB271gLar71WT025uJKUPuZCcQIvfUD0k'
-TELEGRAM_CHAT_ID = '@maftunmebel'
+TELEGRAM_TOKEN = '7710033566:AAEUMNtPbpejMGmf3sAoSaX_ZMD_3h_GT-w'
+TELEGRAM_CHAT_ID = '@desadistores'
 
 
 class ApplicationCreateView(generics.CreateAPIView):

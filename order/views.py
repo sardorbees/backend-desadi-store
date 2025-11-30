@@ -6,8 +6,8 @@ from .models import Order, OrderItem
 from .serializers import OrderSerializer
 
 # 🔑 данные твоего Telegram-бота
-BOT_TOKEN = "8455589037:AAEB271gLar71WT025uJKUPuZCcQIvfUD0k"
-CHAT_ID = "@maftunmebel"
+BOT_TOKEN = "7710033566:AAEUMNtPbpejMGmf3sAoSaX_ZMD_3h_GT-w"
+CHAT_ID = "@desadistores"
 
 class OrderCreateView(generics.CreateAPIView):
     queryset = Order.objects.all()
