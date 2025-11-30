@@ -475,7 +475,7 @@ SWAGGER_SETTINGS = {
 CORS_ALLOW_ALL_ORIGINS = True
 
 CORS_ALLOWED_ORIGINS = [
-    "https://backend-desadi-store.onrender.com/",
+    "https://backend-desadi-store.onrender.com",
     "https://maftun-mebel.vercel.app",
 ]
 
@@ -487,7 +487,7 @@ CSRF_COOKIE_SECURE = True
 
 CSRF_TRUSTED_ORIGINS = [
     "https://maftun-mebel.vercel.app",
-    "https://backend-desadi-store.onrender.com/",
+    "https://backend-desadi-store.onrender.com",
 ]
 
 CSRF_COOKIE_HTTPONLY = False
